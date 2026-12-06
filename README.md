@@ -38,3 +38,8 @@ Eine einfache Java-Konsolenanwendung zur Verwaltung persönlicher monatlicher Au
 1. Projekt in Eclipse (oder einer anderen Java-IDE) öffnen.
 2. `Main.java` kompilieren und starten.
 3. Den Anweisungen im Konsolenmenü folgen (Auswahl über die Zahlen `1` bis `5`).
+
+## Autor
+
+* Name: Kristian Iliev
+* Matrikelnummer: 271226001
